@@ -1,0 +1,126 @@
+{
+  "company_name": "[Your Agency Name]",
+  "tagline": "Custom Software Development & AI Automation for Growth-Stage Companies",
+  
+  "services": {
+    "core_offerings": [
+      {
+        "service_name": "Custom Software Development",
+        "description": "Build scalable web and mobile applications tailored to your business needs",
+        "ideal_for": "Companies needing MVPs, feature additions, or complete platform rebuilds",
+        "typical_timeline": "8-16 weeks",
+        "starting_price_signal": "$50K-$200K"
+      },
+      {
+        "service_name": "AI Automation & Integration",
+        "description": "Implement AI-powered workflows to eliminate manual tasks and boost productivity",
+        "ideal_for": "Businesses with repetitive processes, data analysis needs, or customer service bottlenecks",
+        "typical_timeline": "4-12 weeks",
+        "starting_price_signal": "$30K-$150K"
+      },
+      {
+        "service_name": "AI Chatbots & Customer Support Automation",
+        "description": "Deploy intelligent chatbots that handle customer inquiries 24/7",
+        "ideal_for": "SaaS companies, e-commerce, or service businesses with high support volume",
+        "typical_timeline": "3-8 weeks",
+        "starting_price_signal": "$20K-$80K"
+      },
+      {
+        "service_name": "Legacy System Modernization",
+        "description": "Migrate outdated systems to modern, cloud-native architectures",
+        "ideal_for": "Established companies dealing with technical debt and scalability issues",
+        "typical_timeline": "12-24 weeks",
+        "starting_price_signal": "$100K-$500K"
+      },
+      {
+        "service_name": "Data Pipeline & Analytics Automation",
+        "description": "Build automated data workflows and AI-powered analytics dashboards",
+        "ideal_for": "Data-driven companies needing real-time insights",
+        "typical_timeline": "6-12 weeks",
+        "starting_price_signal": "$40K-$120K"
+      }
+    ],
+    
+    "tech_stack": [
+      "Python (FastAPI, Django)",
+      "React, Next.js",
+      "Node.js",
+      "PostgreSQL, MongoDB",
+      "AWS, GCP, Azure",
+      "OpenAI GPT-5, Claude, Gemini",
+      "LangChain, AutoGen",
+      "Docker, Kubernetes"
+    ]
+  },
+  
+  "value_propositions": [
+    "Cut operational costs by 40-60% through AI automation",
+    "Launch your MVP in 8 weeks or less",
+    "Scale without hiring - automate before you delegate",
+    "Modern tech stack that attracts top engineering talent",
+    "Fixed-price projects with clear milestones",
+    "Post-launch support and iteration included"
+  ],
+  
+  "case_studies": [
+    {
+      "industry": "SaaS",
+      "problem": "Manual customer onboarding taking 2 hours per customer",
+      "solution": "AI-powered onboarding automation",
+      "result": "Reduced to 5 minutes, 90% customer satisfaction"
+    },
+    {
+      "industry": "E-commerce",
+      "problem": "Customer support team overwhelmed with 500+ daily inquiries",
+      "solution": "AI chatbot handling tier-1 support",
+      "result": "70% of inquiries resolved automatically, saved $120K/year"
+    },
+    {
+      "industry": "FinTech",
+      "problem": "Legacy system preventing new feature launches",
+      "solution": "Cloud-native platform rebuild",
+      "result": "3x faster feature deployment, 99.9% uptime"
+    }
+  ],
+  
+  "pricing_philosophy": {
+    "model": "Fixed-price with milestone-based payments",
+    "typical_engagement": "$30K-$200K per project",
+    "retainer_options": "$10K-$50K/month for ongoing development",
+    "discovery_call": "Free 30-minute consultation"
+  },
+  
+  "differentiators": [
+    "Specialized in AI/ML integration - not just web dev",
+    "Fast turnaround without sacrificing quality",
+    "Transparent pricing - no hourly rate surprises",
+    "Post-launch support included in every project",
+    "We speak business, not just code",
+    "Remote-first team across US/Europe time zones"
+  ],
+  
+  "qualification_criteria": {
+    "must_have": [
+      "Budget: Minimum $30K for meaningful projects",
+      "Timeline: At least 4-week engagement",
+      "Decision-maker: Speaking with C-level or VP",
+      "Problem clarity: They know what pain they're solving"
+    ],
+    "red_flags": [
+      "'Just need a quick quote' with no context",
+      "Budget under $20K expecting full product",
+      "No decision-making authority",
+      "Vague requirements like 'make it like Uber'",
+      "Wants everything done in 2 weeks"
+    ]
+  },
+  
+  "messaging_angles": {
+    "for_funded_startups": "You just raised capital. Don't waste it on hiring too early. Build with us, scale with automation.",
+    "for_bootstrapped_founders": "Every dollar counts. Let AI do the heavy lifting so you can focus on customers, not operations.",
+    "for_scaling_companies": "Your team is drowning in manual work. We automate the boring stuff so they can do what they were hired for.",
+    "for_legacy_systems": "Your tech stack is holding you back. We modernize without the big-bang rewrite risk."
+  },
+  
+  "call_to_action": "Book a 30-minute discovery call to see if we're a fit: {CALENDLY_LINK}"
+}

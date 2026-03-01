@@ -1,0 +1,109 @@
+{
+  "campaign_name": "Software Agency & AI Automation Outbound",
+  "description": "Ideal Customer Profile for targeting high-intent businesses needing software development and AI automation services",
+  
+  "industries": [
+    "SaaS",
+    "E-commerce",
+    "FinTech",
+    "HealthTech",
+    "EdTech",
+    "Real Estate Tech",
+    "Marketing Technology",
+    "HR Tech",
+    "Supply Chain & Logistics",
+    "Professional Services"
+  ],
+  
+  "company_size": {
+    "min_employees": 10,
+    "max_employees": 500,
+    "sweet_spot": "20-200 employees"
+  },
+  
+  "revenue_indicators": {
+    "min_annual_revenue": "$1M",
+    "funding_status": ["Seed", "Series A", "Series B", "Bootstrapped with revenue"]
+  },
+  
+  "roles": [
+    "CEO",
+    "CTO",
+    "VP Engineering",
+    "VP Product",
+    "Head of Engineering",
+    "Head of Product",
+    "Co-Founder",
+    "Founder",
+    "Director of Engineering",
+    "VP Operations",
+    "COO"
+  ],
+  
+  "seniority_levels": [
+    "C-Level",
+    "VP-Level",
+    "Director",
+    "Founder"
+  ],
+  
+  "buying_signals": [
+    "recent funding round",
+    "hiring for engineering roles",
+    "product launch announced",
+    "scaling challenges mentioned",
+    "legacy system complaints",
+    "manual process pain points",
+    "competitors mentioned",
+    "looking for automation",
+    "AI integration interest",
+    "RFP posted",
+    "vendor evaluation posts"
+  ],
+  
+  "pain_points_to_target": [
+    "slow development cycles",
+    "technical debt accumulation",
+    "lack of in-house AI expertise",
+    "manual workflows eating time",
+    "struggling to scale operations",
+    "high customer acquisition costs",
+    "poor data insights",
+    "integration nightmares",
+    "outdated tech stack",
+    "team productivity issues"
+  ],
+  
+  "apollo_keywords": [
+    "AI implementation",
+    "automation strategy",
+    "digital transformation",
+    "software development",
+    "custom software",
+    "MVP development",
+    "technical consulting"
+  ],
+  
+  "geographic_focus": [
+    "United States",
+    "Canada",
+    "United Kingdom",
+    "Germany",
+    "Australia"
+  ],
+  
+  "exclusions": {
+    "company_types": ["Government", "Non-profit", "Education (K-12)"],
+    "industries_to_avoid": ["Adult entertainment", "Gambling", "Tobacco"],
+    "company_size_avoid": "<5 employees or >2000 employees"
+  },
+  
+  "lead_scoring_weights": {
+    "intent_to_buy": 0.25,
+    "pain_validated": 0.20,
+    "urgency_timing": 0.15,
+    "decision_maker_power": 0.25,
+    "low_resistance": 0.10,
+    "budget_indicators": 0.05
+  }
+}
